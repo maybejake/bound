@@ -27,7 +27,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -36,7 +36,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -55,7 +55,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -64,7 +64,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -83,7 +83,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -92,7 +92,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -111,7 +111,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -120,7 +120,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -139,7 +139,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -148,7 +148,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -167,7 +167,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -176,7 +176,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -195,7 +195,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -204,7 +204,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -223,7 +223,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -232,7 +232,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -251,7 +251,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -260,7 +260,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -279,7 +279,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -288,7 +288,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -307,7 +307,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -316,7 +316,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -335,7 +335,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -344,7 +344,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -363,7 +363,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -372,7 +372,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -391,7 +391,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -400,7 +400,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -419,7 +419,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -428,7 +428,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -447,7 +447,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -456,7 +456,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -475,7 +475,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -484,7 +484,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -503,7 +503,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -512,7 +512,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -531,7 +531,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -540,7 +540,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -559,7 +559,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -568,7 +568,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -587,7 +587,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -596,7 +596,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -615,7 +615,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -624,7 +624,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -643,7 +643,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -652,7 +652,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -671,7 +671,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -680,7 +680,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -699,7 +699,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -708,7 +708,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -727,7 +727,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -736,7 +736,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -755,7 +755,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -764,7 +764,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -783,7 +783,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -792,7 +792,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -811,7 +811,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -820,7 +820,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -839,7 +839,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -848,7 +848,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -867,7 +867,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -876,7 +876,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -895,7 +895,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -904,7 +904,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -923,7 +923,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -932,7 +932,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -951,7 +951,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -960,7 +960,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -979,7 +979,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -988,7 +988,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1007,7 +1007,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1016,7 +1016,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1035,7 +1035,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1044,7 +1044,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1063,7 +1063,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1072,7 +1072,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1091,7 +1091,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1100,7 +1100,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1119,7 +1119,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1128,7 +1128,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1147,7 +1147,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1156,7 +1156,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1175,7 +1175,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1184,7 +1184,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1203,7 +1203,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1212,7 +1212,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1231,7 +1231,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1240,7 +1240,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1259,7 +1259,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1268,7 +1268,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1287,7 +1287,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1296,7 +1296,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1315,7 +1315,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1324,7 +1324,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1343,7 +1343,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1352,7 +1352,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1371,7 +1371,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1380,7 +1380,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1399,7 +1399,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1408,7 +1408,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1427,7 +1427,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1436,7 +1436,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1455,7 +1455,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1464,7 +1464,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1483,7 +1483,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1492,7 +1492,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1511,7 +1511,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1520,7 +1520,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1539,7 +1539,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1548,7 +1548,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1567,7 +1567,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1576,7 +1576,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1595,7 +1595,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1604,7 +1604,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1623,7 +1623,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1632,7 +1632,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1651,7 +1651,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1660,7 +1660,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1679,7 +1679,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1688,7 +1688,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1707,7 +1707,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1716,7 +1716,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1735,7 +1735,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1744,7 +1744,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1763,7 +1763,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1772,7 +1772,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1791,7 +1791,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1800,7 +1800,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1819,7 +1819,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1828,7 +1828,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1847,7 +1847,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1856,7 +1856,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1875,7 +1875,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1884,7 +1884,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1903,7 +1903,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1912,7 +1912,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1931,7 +1931,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1940,7 +1940,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1959,7 +1959,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1968,7 +1968,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -1987,7 +1987,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -1996,7 +1996,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2015,7 +2015,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2024,7 +2024,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2043,7 +2043,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2052,7 +2052,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2071,7 +2071,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2080,7 +2080,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2099,7 +2099,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2108,7 +2108,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2127,7 +2127,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2136,7 +2136,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2155,7 +2155,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2164,7 +2164,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2183,7 +2183,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2192,7 +2192,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2211,7 +2211,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2220,7 +2220,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2239,7 +2239,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2248,7 +2248,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2267,7 +2267,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2276,7 +2276,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2295,7 +2295,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2304,7 +2304,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2323,7 +2323,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2332,7 +2332,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2351,7 +2351,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2360,7 +2360,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2379,7 +2379,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2388,7 +2388,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2407,7 +2407,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2416,7 +2416,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2435,7 +2435,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2444,7 +2444,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2463,7 +2463,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2472,7 +2472,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2491,7 +2491,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2500,7 +2500,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2519,7 +2519,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2528,7 +2528,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2547,7 +2547,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2556,7 +2556,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2575,7 +2575,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2584,7 +2584,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2603,7 +2603,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2612,7 +2612,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2631,7 +2631,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2640,7 +2640,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2659,7 +2659,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2668,7 +2668,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",
@@ -2687,7 +2687,7 @@
             },
             {
                 "requirements": {
-                    "condition": "minecraft:value_check",
+                    "type": "minecraft:int_value_check",
                     "value": {
                         "type": "minecraft:score",
                         "target": {
@@ -2696,7 +2696,7 @@
                         },
                         "score": "player_motion.internal.store"
                     },
-                    "range": 1
+                    "test": 1
                 },
                 "effect": {
                     "type": "minecraft:apply_impulse",

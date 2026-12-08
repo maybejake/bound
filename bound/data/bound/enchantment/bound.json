@@ -24,7 +24,7 @@
           "function": "bound:check"
         },
         "requirements": {
-          "condition": "minecraft:entity_properties",
+          "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
             "type_specific/player": {
